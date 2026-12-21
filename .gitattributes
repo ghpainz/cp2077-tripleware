@@ -1,0 +1,4 @@
+* text=auto
+*.reds text eol=crlf
+*.yaml text eol=crlf
+*.xml text eol=crlf
