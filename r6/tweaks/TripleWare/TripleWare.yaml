@@ -1,0 +1,25 @@
+# TripleWare - İşletim Sistemi (OS) yuvası sayısını 1'den 3'e çıkarır.
+
+# Ek OS yuvaları için ayrı slot kayıtları (kilitsiz, perk gerektirmez).
+# DoubleWare ile aynı ad kullanılıyor ki eski kayıtlardaki 2. yuva korunsun.
+EquipmentArea.DoubleWare_OSSlot2:
+  $base: EquipmentArea.SimpleEquipSlot
+
+EquipmentArea.TripleWare_OSSlot3:
+  $base: EquipmentArea.SimpleEquipSlot
+
+EquipmentArea.SystemReplacementCW:
+  equipSlots:
+    - !append-once EquipmentArea.DoubleWare_OSSlot2
+    - !append-once EquipmentArea.TripleWare_OSSlot3
+
+# Militech Canto Mk.6 (Legendary++): Blackwall Gateway'i deck'in içine gömülü olduğu için
+# Canto'da kalıyor; Arasaka Shadow Mk.5'in tüm takılma yetenekleri Canto'ya ekleniyor.
+# Böylece tek deck ile hem Blackwall hem Arasaka özellikleri kullanılabiliyor.
+Items.HauntedCyberdeck_LegendaryPlusPlus:
+  OnEquip:
+    - !append-once Items.AdvancedArasakaShadowMKVLegendary_inline0
+    - !append-once Items.ExtendRevealTimeAbility
+    - !append-once Items.CovertCostReductionAbility
+    - !append-once Items.RegenerateRamAfterStealthTakedownAbility
+    - !append-once Items.OverclockAwarenessCostIgnoreAbility

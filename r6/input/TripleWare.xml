@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<!-- TripleWare: 2. ve 3. OS yuvalarındaki cyberware için ayrı tuşlar. Input Loader gerektirir.
+     Ayarlar > Kontroller'den değiştirilebilir (overridableUI="dw_secondOS" / "tw_thirdOS").
+     Varsayılan: 6 ve 7 -->
+<bindings>
+	<context name="Abilities" append="true">
+		<action name="DW_SecondOS" map="DW_SecondOS_Button" />
+		<action name="TW_ThirdOS" map="TW_ThirdOS_Button" />
+	</context>
+
+	<context name="UI_QuickHackPanel" append="true">
+		<action name="DW_SecondOS" map="DW_SecondOS_Button" />
+		<action name="TW_ThirdOS" map="TW_ThirdOS_Button" />
+	</context>
+
+	<mapping name="DW_SecondOS_Button" type="Button">
+		<button id="IK_6" overridableUI="dw_secondOS" />
+	</mapping>
+
+	<mapping name="TW_ThirdOS_Button" type="Button">
+		<button id="IK_7" overridableUI="tw_thirdOS" />
+	</mapping>
+</bindings>

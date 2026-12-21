@@ -1,0 +1,9 @@
+# DoubleWare - İşletim Sistemi (OS) yuvası sayısını 1'den 2'ye çıkarır.
+
+# Ikinci OS yuvası için ayrı bir slot kaydı (kilitsiz, perk gerektirmez)
+EquipmentArea.DoubleWare_OSSlot2:
+  $base: EquipmentArea.SimpleEquipSlot
+
+EquipmentArea.SystemReplacementCW:
+  equipSlots:
+    - !append-once EquipmentArea.DoubleWare_OSSlot2

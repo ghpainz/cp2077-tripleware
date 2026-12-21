@@ -1,0 +1,9 @@
+# Game files and backups that must not be published
+options.json
+*.doubleware-backup
+*.log
+
+# OS clutter
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<!-- DoubleWare: 2. OS yuvasındaki cyberware için ayrı tuş. Input Loader gerektirir.
+     Ayarlar > Kontroller'den değiştirilebilir (overridableUI="dw_secondOS"). Varsayılan: 6 -->
+<bindings>
+	<context name="Abilities" append="true">
+		<action name="DW_SecondOS" map="DW_SecondOS_Button" />
+	</context>
+
+	<context name="UI_QuickHackPanel" append="true">
+		<action name="DW_SecondOS" map="DW_SecondOS_Button" />
+	</context>
+
+	<mapping name="DW_SecondOS_Button" type="Button">
+		<button id="IK_6" overridableUI="dw_secondOS" />
+	</mapping>
+</bindings>
